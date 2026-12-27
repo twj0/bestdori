@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "bestdori-random-images",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "vars": {
+    "CACHE_TTL_SECONDS": "86400",
+    "UPSTREAM_TIMEOUT_MS": "10000"
+  }
+  // After adding your domain to Cloudflare, configure it here:
+  // ,"routes": [{ "pattern": "img.example.com", "custom_domain": true }]
+}

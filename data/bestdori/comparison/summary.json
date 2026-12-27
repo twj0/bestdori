@@ -1,0 +1,49 @@
+{
+  "updated_at": "2026-12-27T13:46:11+00:00",
+  "scope": "JP card_normal.png and card_after_training.png; same public resource directories",
+  "resource_count": 2450,
+  "normal_accessible": 2178,
+  "after_accessible": 1712,
+  "total_accessible_images": 3890,
+  "pair_counts": {
+    "both": 1600,
+    "normal_only": 578,
+    "after_only": 112,
+    "neither": 160,
+    "unresolved": 0
+  },
+  "by_rarity": {
+    "1": {
+      "normal_only": 40
+    },
+    "2": {
+      "neither": 111,
+      "normal_only": 538,
+      "both": 2
+    },
+    "3": {
+      "both": 593
+    },
+    "4": {
+      "both": 613,
+      "after_only": 89
+    },
+    "5": {
+      "neither": 8,
+      "after_only": 23,
+      "both": 392
+    },
+    "not_in_card_catalogue": {
+      "neither": 41
+    }
+  },
+  "normal_checked_at": [
+    "2026-12-27T13:40:42+00:00",
+    "2026-12-27T13:45:50+00:00"
+  ],
+  "after_checked_at": [
+    "2026-12-27T13:29:55+00:00",
+    "2026-12-27T13:35:41+00:00"
+  ],
+  "limitation": "PNG header availability only; directories absent from both public indexes are not enumerated"
+}

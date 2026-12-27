@@ -1,0 +1,13 @@
+{
+  "worker": "bestdori-random-images",
+  "deployed_on": "2026-12-27",
+  "workers_dev_url": "https://bestdori-random-images.de5net.workers.dev",
+  "version_id": "54165d94-0636-47ce-a51a-f53ad4ca65b3",
+  "catalogue_version": "ff4a05fcb2e2bbd6",
+  "images": { "normal": 2178, "after": 1712, "all": 3890, "pairs": 1600 },
+  "custom_domain": null,
+  "user_confirmed_access": true,
+  "user_confirmation_date": "2026-12-27",
+  "live_checks_completed": false,
+  "live_check_limitation": "Local workers.dev DNS returned unrelated addresses; verified Cloudflare addresses from two DNS-over-HTTPS resolvers still encountered TLS connection resets. Waiting for a custom domain to continue live checks."
+}

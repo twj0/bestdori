@@ -1,0 +1,37 @@
+{
+  "catalogue_url": "https://bestdori.com/api/cards/all.5.json",
+  "catalogue_sha256": "da614b812fdb4036595fa062b5cf7848cacc20a27ddf248bcfee1d63ef1d6ac4",
+  "scope": "JP card_after_training.png; unique resource directories from the selected public indexes",
+  "verification": "HTTP GET Range bytes=0-511; PNG signature, IHDR and positive dimensions; homepage HTML fallback identified separately",
+  "limitation": "Checks header availability, not complete-file integrity; unlisted directories are not enumerated",
+  "started_at": "2026-12-27T13:36:40+00:00",
+  "updated_at": "2026-12-27T13:36:40+00:00",
+  "current_run_seconds": 0.0,
+  "candidate_count": 2450,
+  "checked_count": 2450,
+  "pending_count": 0,
+  "results": {
+    "accessible": 1712,
+    "unavailable": 738,
+    "unresolved": 0
+  },
+  "http_statuses": {
+    "206": 1729,
+    "200": 721
+  },
+  "dimensions": {
+    "1334x1002": 1711,
+    "1334x992": 1
+  },
+  "response_body_bytes_read": 1254400,
+  "accessible_image_bytes": 1116457357,
+  "first_checked_at": "2026-12-27T13:29:55+00:00",
+  "last_checked_at": "2026-12-27T13:35:41+00:00",
+  "sources": {
+    "card_count": 2529,
+    "card_resource_count": 2409,
+    "asset_index_url": "https://bestdori.com/api/explorer/jp/assets/_info.json",
+    "asset_index_sha256": "b74b6b1a6d6c135074b6bcc6c1294270cc11e5cc6a3412ccf8399ec26d6b9472",
+    "asset_resource_count": 2331
+  }
+}
